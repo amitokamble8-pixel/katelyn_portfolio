@@ -62,7 +62,7 @@ export const PROFILE = {
     youtube: "",
     instagram: "",
   },
-  cv: "/placeholder.pdf", // TODO: add the CV PDF here
+  cv: "cv.pdf", // TODO: add the CV PDF here
   photo: "",
   aboutPhoto: "",
 };
